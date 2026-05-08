@@ -1,0 +1,34 @@
+# Local secrets and environment files
+.env
+.env.*
+.secrets/
+
+# Large downloaded model artifacts (kept outside repo)
+UKMTransformer/lab/gpt5/data/
+UKMTransformer/lab/gpt5/outputs/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Python build artifacts
+build/
+dist/
+*.egg-info/
+*.egg
+
+# Editor/OS
+.DS_Store
+.idea/
+.vscode/
+.pytest_cache/
+
+# Quarantined artifacts (temporary)
+quarantine/
+model_cache/
+xlstm_7b_model/
+
+# Local run/benchmark outputs
+runs/
